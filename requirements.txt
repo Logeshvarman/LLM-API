@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-openrouter
+pydantic
+python-dotenv
+fastapi
+uvicorn
+pandas

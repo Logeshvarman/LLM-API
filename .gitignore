@@ -1,0 +1,23 @@
+# Environment variables & secrets
+.env
+.env.*
+
+# Virtual environments
+vnv/
+venv/
+.venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

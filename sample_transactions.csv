@@ -1,0 +1,50 @@
+date,merchant,description,amount,last_used_days
+2026-09-01,Acme Corp Payroll,Monthly Salary Direct Deposit,3600.00,
+2026-09-02,Oakwood Apartments,Monthly Rent,-1450.00,
+2026-09-04,City Electric & Internet,Monthly Utility Bundle,-130.00,
+2026-09-06,Whole Foods,Weekly Groceries,-195.00,
+2026-09-07,Netflix,Video Subscription,-15.99,3
+2026-09-08,Spotify,Music Subscription,-10.99,1
+2026-09-09,StreamMax,Streaming Subscription,-19.99,62
+2026-09-10,FitApp,Fitness Membership,-14.99,48
+2026-09-11,CloudVault,Cloud Storage Plan,-9.99,4
+2026-09-12,Adobe,Creative Cloud Plan,-22.99,2
+2026-09-14,DoorDash,Dinner Delivery,-48.00,
+2026-09-18,Trader Joe's,Groceries,-185.00,
+2026-09-21,UberEats,Lunch Delivery,-62.00,
+2026-09-25,DoorDash,Weekend Delivery,-65.00,
+2026-09-27,Shell Gas Station,Fuel,-55.00,
+2026-10-01,Acme Corp Payroll,Monthly Salary Direct Deposit,3600.00,
+2026-10-02,Oakwood Apartments,Monthly Rent,-1450.00,
+2026-10-04,City Electric & Internet,Monthly Utility Bundle,-132.00,
+2026-10-06,Whole Foods,Weekly Groceries,-205.00,
+2026-10-07,Netflix,Video Subscription,-15.99,2
+2026-10-08,Spotify,Music Subscription,-10.99,1
+2026-10-09,StreamMax,Streaming Subscription,-19.99,62
+2026-10-10,FitApp,Fitness Membership,-14.99,48
+2026-10-11,CloudVault,Cloud Storage Plan,-9.99,5
+2026-10-12,Adobe,Creative Cloud Plan,-22.99,1
+2026-10-15,DoorDash,Dinner Delivery,-58.00,
+2026-10-19,Trader Joe's,Groceries,-190.00,
+2026-10-22,Grubhub,Lunch Delivery,-54.00,
+2026-10-26,DoorDash,Late Night Delivery,-70.00,
+2026-10-28,Shell Gas Station,Fuel,-58.00,
+2026-11-01,Acme Corp Payroll,Monthly Salary Direct Deposit,3600.00,
+2026-11-02,Oakwood Apartments,Monthly Rent,-1450.00,
+2026-11-04,City Electric & Internet,Monthly Utility Bundle,-135.00,
+2026-11-06,Whole Foods,Weekly Groceries,-210.00,
+2026-11-07,Netflix,Video Subscription,-15.99,1
+2026-11-08,Spotify,Music Subscription,-10.99,1
+2026-11-09,StreamMax,Streaming Subscription,-19.99,62
+2026-11-10,FitApp,Fitness Membership,-14.99,48
+2026-11-11,CloudVault,Cloud Storage Plan,-9.99,3
+2026-11-12,Adobe,Creative Cloud Plan,-22.99,2
+2026-11-13,DoorDash,Dinner Delivery,-72.00,
+2026-11-16,UberEats,Weekend Delivery,-84.00,
+2026-11-18,Trader Joe's,Groceries,-195.00,
+2026-11-20,DoorDash,Lunch Delivery,-64.00,
+2026-11-22,Grubhub,Dinner Delivery,-75.00,
+2026-11-23,Sneaker Boutique,Flash Sale Sneakers,-115.00,
+2026-11-24,Amazon,Impulse Gadget Order,-49.00,
+2026-11-25,Starbucks,Coffee Bar Treat,-18.50,
+2026-11-27,Shell Gas Station,Fuel,-56.00,
